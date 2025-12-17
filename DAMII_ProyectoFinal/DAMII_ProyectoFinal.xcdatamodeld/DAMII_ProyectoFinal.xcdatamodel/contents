@@ -1,4 +1,33 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="1" systemVersion="11A491" minimumToolsVersion="Automatic" sourceLanguage="Swift" usedWithCloudKit="false" userDefinedModelVersionIdentifier="">
-    <elements/>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="23605" systemVersion="23F79" minimumToolsVersion="Automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="HabitacionEntity" representedClassName="HabitacionEntity" syncable="YES" codeGenerationType="class">
+        <attribute name="aireAcondicionado" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="banioPrivado" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="cajaFuerte" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="descripcion" optional="YES" attributeType="String"/>
+        <attribute name="fotos" optional="YES" attributeType="String"/>
+        <attribute name="id" optional="YES" attributeType="String"/>
+        <attribute name="mascotas" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="metraje" optional="YES" attributeType="Integer 16" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="numeroCamas" optional="YES" attributeType="Integer 16" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="precio" optional="YES" attributeType="Decimal" defaultValueString="0.0"/>
+        <attribute name="tiposCama" optional="YES" attributeType="String"/>
+        <attribute name="tv" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+    </entity>
+    <entity name="ReservaEntity" representedClassName="ReservaEntity" syncable="YES" codeGenerationType="class">
+        <attribute name="descripcion" optional="YES" attributeType="String"/>
+        <attribute name="estado" optional="YES" attributeType="Integer 16" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="fecha" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="id" optional="YES" attributeType="String"/>
+        <attribute name="idHabitacion" optional="YES" attributeType="String"/>
+        <attribute name="idUser" optional="YES" attributeType="String"/>
+        <attribute name="precio" optional="YES" attributeType="Decimal" defaultValueString="0.0"/>
+        <attribute name="tipoHabitacion" optional="YES" attributeType="String"/>
+    </entity>
+    <entity name="UserEntity" representedClassName="UserEntity" syncable="YES" codeGenerationType="class">
+        <attribute name="email" optional="YES" attributeType="String"/>
+        <attribute name="id" optional="YES" attributeType="String"/>
+        <attribute name="nombre" optional="YES" attributeType="String"/>
+        <attribute name="tipoUsuario" optional="YES" attributeType="Integer 16" defaultValueString="0" usesScalarValueType="YES"/>
+    </entity>
 </model>
